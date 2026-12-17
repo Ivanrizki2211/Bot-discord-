@@ -1,0 +1,8 @@
+{
+  "name": "ditopup-discord-store",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node --env-file=.env src/index.js", "deploy": "node --env-file=.env src/commands.js" },
+  "dependencies": { "discord.js": "^14.16.3", "express": "^4.21.2" }
+}
